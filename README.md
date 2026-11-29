@@ -1,4 +1,4 @@
-# Ivan
+# SkyWhy
 
 **Fullstack Developer**
 
@@ -6,7 +6,7 @@ Building fast, accessible, and scalable web applications. Official self-employed
 
 ## Contact
 
-- Telegram: [@SkyWhySsS](https://t.me/SkyWhySsS)
+- Telegram: [SkyWhySsS](https://t.me/SkyWhySsS)
 - Portfolio: [soon](https://ТВОЙ_ДОМЕН_ИЛИ_ССЫЛКА)
 
 ## Stack

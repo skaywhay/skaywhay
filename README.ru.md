@@ -1,4 +1,4 @@
-# Иван
+# SkyWhy
 
 **Fullstack Developer**
 
@@ -6,7 +6,7 @@
 
 ## Контакты
 
-- Telegram: [@ТВОЙ_ЮЗЕРНЕЙМ_БЕЗ_@](https://t.me/ТВОЙ_ЮЗЕРНЕЙМ_БЕЗ_@)
+- Telegram: [SkyWhySsS](https://t.me/SkyWhySsS)
 - Email: [ТВОЙ_EMAIL](mailto:ТВОЙ_EMAIL)
 - Портфолио: [ТВОЙ_ДОМЕН_ИЛИ_ССЫЛКА](https://ТВОЙ_ДОМЕН_ИЛИ_ССЫЛКА)
 
