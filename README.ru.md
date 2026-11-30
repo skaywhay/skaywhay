@@ -7,8 +7,7 @@
 ## Контакты
 
 - Telegram: [SkyWhySsS](https://t.me/SkyWhySsS)
-- Email: [ТВОЙ_EMAIL](mailto:ТВОЙ_EMAIL)
-- Портфолио: [ТВОЙ_ДОМЕН_ИЛИ_ССЫЛКА](https://ТВОЙ_ДОМЕН_ИЛИ_ССЫЛКА)
+- Портфолио: [github]([https://ТВОЙ_ДОМЕН_ИЛИ_ССЫЛКА](https://github.com/skaywhay/MyPortfolio))
 
 ## Стек
 
@@ -20,22 +19,6 @@
 
 ### Инструменты
 `VS Code (Cursor)` `Git` `Linux` `Vercel` `Cloudflare` `Supabase` `Vitest` `Playwright`
-
-## Проекты
-
-### НАЗВАНИЕ_ПРОЕКТА_1
-**Роль:** ТВОЯ_РОЛЬ  
-**Стек:** `React` `TS` `Node` `PG` `Docker`  
-**Особенности:** RBAC, Real-time (Socket.io), PDF/Excel Reports, CI/CD, Dockerized deploy  
-**Демо:** [https://demo1.твойдомен.dev](https://demo1.твойдомен.dev)  
-**Код:** [https://github.com/skaywhay/repo1](https://github.com/skaywhay/repo1)
-
-### НАЗВАНИЕ_ПРОЕКТА_2
-**Роль:** ТВОЯ_РОЛЬ  
-**Стек:** `Next.js` `Shadcn` `TanStack Query`  
-**Особенности:** Complex tables, Forms, Charts, Dark Mode, a11y (WCAG AA)  
-**Демо:** [https://demo2.твойдомен.dev](https://demo2.твойдомен.dev)  
-**Код:** [https://github.com/skaywhay/repo2](https://github.com/skaywhay/repo2)
 
 ## Статистика
 
