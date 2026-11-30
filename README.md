@@ -7,7 +7,7 @@ Building fast, accessible, and scalable web applications. Official self-employed
 ## Contact
 
 - Telegram: [SkyWhySsS](https://t.me/SkyWhySsS)
-- Portfolio: [soon](https://ТВОЙ_ДОМЕН_ИЛИ_ССЫЛКА)
+- Portfolio: [github]([https://ТВОЙ_ДОМЕН_ИЛИ_ССЫЛКА](https://github.com/skaywhay/MyPortfolio))
 
 ## Stack
 
@@ -19,22 +19,6 @@ Building fast, accessible, and scalable web applications. Official self-employed
 
 ### Tools
 `VS Code (Cursor)` `Git` `Linux` `Vercel` `Cloudflare` `Supabase` `Vitest` `Playwright`
-
-## Projects
-
-### НАЗВАНИЕ_ПРОЕКТА_1
-**Role:** ТВОЯ_РОЛЬ  
-**Stack:** `React` `TS` `Node` `PG` `Docker`  
-**Highlights:** RBAC, Real-time (Socket.io), PDF/Excel Reports, CI/CD, Dockerized deploy  
-**Demo:** [https://demo1.твойдомен.dev](https://demo1.твойдомен.dev)  
-**Code:** [https://github.com/skaywhay/repo1](https://github.com/skaywhay/repo1)
-
-### НАЗВАНИЕ_ПРОЕКТА_2
-**Role:** ТВОЯ_РОЛЬ  
-**Stack:** `Next.js` `Shadcn` `TanStack Query`  
-**Highlights:** Complex tables, Forms, Charts, Dark Mode, a11y (WCAG AA)  
-**Demo:** [https://demo2.твойдомен.dev](https://demo2.твойдомен.dev)  
-**Code:** [https://github.com/skaywhay/repo2](https://github.com/skaywhay/repo2)
 
 ## Stats
 
