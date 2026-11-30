@@ -7,7 +7,7 @@ Building fast, accessible, and scalable web applications. Official self-employed
 ## Contact
 
 - Telegram: [SkyWhySsS](https://t.me/SkyWhySsS)
-- Portfolio: [github]([https://ТВОЙ_ДОМЕН_ИЛИ_ССЫЛКА](https://github.com/skaywhay/MyPortfolio))
+- Portfolio: [github](https://github.com/skaywhay/MyPortfolio)
 
 ## Stack
 
