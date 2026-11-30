@@ -7,7 +7,7 @@
 ## Контакты
 
 - Telegram: [SkyWhySsS](https://t.me/SkyWhySsS)
-- Портфолио: [github]([https://ТВОЙ_ДОМЕН_ИЛИ_ССЫЛКА](https://github.com/skaywhay/MyPortfolio))
+- Портфолио: [github](https://github.com/skaywhay/MyPortfolio)
 
 ## Стек
 
